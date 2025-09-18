@@ -1,0 +1,55 @@
+# Python编译产物
+__pycache__/  # Python 编译缓存目录
+*.pyc
+*.pyo
+*.pyd
+*.dll          # 扩展模块（Windows 下的 .dll）
+*.egg-info/   # pip 打包/安装生成的元数据
+.eggs/                       # 同上，另一种目录形式
+pip-wheel-metadata/          # 构建 wheel 时的中间产物
+build/                       # 打包/构建输出目录
+dist/                        # 分发包输出目录
+
+# 虚拟环境
+mini_bert/  # 整个本地虚拟环境忽略（包含 Lib/、Scripts/ 等）
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 数据
+data/** 
+!data/README.md             # 放行说明文件
+!data/samples/**            # 放行极小样例数据（可演示/单元测试）
+
+
+# 缓存
+.huggingface/
+.cache/
+datasets/
+cache/
+
+# 训练输出&日志
+tb_logs/
+lightning_logs/
+logs/
+**/checkpoints/             # 任意层级的 checkpoints 目录
+events.out.tfevents.*       # TensorBoard 事件文件
+wandb/                      # W&B 本地日志（如有）
+
+# 模型&检查点
+*.ckpt
+*.pt
+*.bin
+*.npz
+*.safetensors
+
+# notebooks缓存
+.ipynb_checkpoints/
+
+# ===== 环境变量/密钥（如使用）=====
+.env
+.env.*
