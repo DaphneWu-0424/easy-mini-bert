@@ -12,6 +12,7 @@ dist/                        # 分发包输出目录
 
 # 虚拟环境
 mini_bert/  # 整个本地虚拟环境忽略（包含 Lib/、Scripts/ 等）
+mini_bert/** 
 
 # IDE/OS
 .vscode/
